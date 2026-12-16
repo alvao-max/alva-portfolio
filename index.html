@@ -154,6 +154,11 @@
   .drop .more { margin-top: 18px; font-size: 0.95rem; line-height: 1.65; max-width: 52ch; opacity: .85; }
   .drop .more:empty { display: none; }
   .drop .more p + p { margin-top: 1em; }
+  .platforms { list-style: none; margin: 26px 0 0; padding: 0; display: grid; grid-template-columns: 1fr 1fr; border-top: 1px solid rgba(246, 243, 240, .22); max-width: 52ch; }
+  .platforms li { padding: 16px 16px 16px 0; border-bottom: 1px solid rgba(246, 243, 240, .22); }
+  .platforms li:nth-child(even) { padding-left: 16px; border-left: 1px solid rgba(246, 243, 240, .22); }
+  .platforms strong { display: block; font-family: var(--serif); font-weight: 300; font-size: 1.35rem; line-height: 1.1; }
+  .platforms span { display: block; margin-top: 6px; font-size: 0.82rem; line-height: 1.45; opacity: .75; }
   .shots { grid-area: shots; display: grid; grid-template-columns: 1fr 1fr; gap: 12px; align-items: start; }
   .shots img { display: block; width: 100%; height: auto; }
   .shots .ph { aspect-ratio: 4 / 3; display: grid; place-items: center; font-family: var(--serif); font-style: italic; font-weight: 300; font-size: 0.95rem; color: rgba(246, 243, 240, .7); border: 1px solid rgba(246, 243, 240, .25); }
@@ -411,7 +416,13 @@
           <h3><button type="button" class="skill-head" aria-expanded="false"><span class="num">06</span><span class="title" data-i18n="s1.t">Marketing &amp; digital communication</span><span class="tool" data-i18n="s1.k"></span><span class="x" aria-hidden="true"></span></button></h3>
           <div class="drop"><div class="drop-inner">
             <span class="tag" data-i18n="s1.k">The big blade</span>
-            <div class="text"><p class="short" data-i18n="s1.d">Campaigns, social media and content that reach the right audience with a clear message.</p><div class="more" data-i18n="s1.more"></div></div>
+            <div class="text"><p class="short" data-i18n="s1.d">Campaigns, social media and content that reach the right audience with a clear message.</p><div class="more" data-i18n="s1.more"></div>
+              <ul class="platforms">
+                <li><strong>Meta</strong><span data-i18n="pl.meta"></span></li>
+                <li><strong>Google Ads</strong><span data-i18n="pl.google"></span></li>
+                <li><strong>TikTok</strong><span data-i18n="pl.tiktok"></span></li>
+                <li><strong>Pinterest</strong><span data-i18n="pl.pinterest"></span></li>
+              </ul></div>
             <div class="shots"><div class="ph" data-i18n="work.ph"></div><div class="ph" data-i18n="work.ph"></div></div>
             <div class="links"></div>
           </div></div>
@@ -574,7 +585,9 @@ const translations = {
     "s6.t": "Sales &amp; leadership", "s6.d": "Driving results and getting a team to pull the same way.", "s6.k": "The bottle opener",
     "s7.t": "Administration &amp; coordination", "s7.d": "Structure, planning and follow-up so projects run on time.", "s7.k": "The tweezers",
     "s8.t": "International work experience", "s8.d": "Used to working across cultures and languages, and comfortable in new places.", "s8.k": "The compass",
-    "s1.more": "<p>Write about your experience here: where you have worked with this, what you did and what came out of it.</p><p>Add as many paragraphs as you like.</p>",
+    "s1.more": "<p>I plan and run paid advertising and social media across Meta, Google, TikTok and Pinterest: the idea, the creative and the copy, who it should reach, and following up on what works.</p>",
+    "pl.meta": "Facebook and Instagram ads: campaigns, audiences and creative.", "pl.google": "Search and display ads that meet people when they are looking.",
+    "pl.tiktok": "Short videos and ads made for the feed.", "pl.pinterest": "Pins and ads that turn inspiration into visits to the shop.",
     "s2.more": "<p>I created the visual design for the Suisen e-commerce website: layout, typography, colours and imagery, along with matching graphics for social media.</p>",
     "s3.more": "<p>I created guidd, a life-planning web app that turns vision boards into goals, projects and tasks in a calendar, with finances, a journal and a built-in AI guide. It works on phone, tablet and desktop.</p><p>I also built the Suisen e-commerce website, with collections, product pages, a shopping bag and member sign-in.</p><p>And I built the online shop for cntered, a saffron evening latte brand, with product pages, a monthly subscription and a shopping bag.</p>",
     "s4.more": "<p>guidd, the app I created, has a built-in AI guide that members can chat with to plan their goals, projects and calendar.</p>",
@@ -626,7 +639,9 @@ const translations = {
     "s6.t": "Försäljning och ledarskap", "s6.d": "Driva resultat och få teamet att dra åt samma håll.", "s6.k": "Kapsylöppnaren",
     "s7.t": "Administration och koordinering", "s7.d": "Struktur, planering och uppföljning så att projekt blir klara i tid.", "s7.k": "Pincetten",
     "s8.t": "Internationell arbetslivserfarenhet", "s8.d": "Van att arbeta över kultur- och språkgränser och trygg i nya miljöer.", "s8.k": "Kompassen",
-    "s1.more": "<p>Skriv om din erfarenhet här: var du har arbetat med det här, vad du gjorde och vad det ledde till.</p><p>Lägg till så många stycken du vill.</p>",
+    "s1.more": "<p>Jag planerar och driver annonsering och sociala medier på Meta, Google, TikTok och Pinterest: idén, det kreativa och texterna, vem det ska nå och uppföljning av vad som fungerar.</p>",
+    "pl.meta": "Annonser på Facebook och Instagram: kampanjer, målgrupper och kreativt.", "pl.google": "Sök- och displayannonser som möter människor när de letar.",
+    "pl.tiktok": "Korta videor och annonser gjorda för flödet.", "pl.pinterest": "Pins och annonser som gör inspiration till besök i butiken.",
     "s2.more": "<p>Jag har skapat den visuella designen för Suisens e-handelswebbplats: layout, typografi, färger och bildspråk, samt matchande grafik för sociala medier.</p>",
     "s3.more": "<p>Jag har skapat guidd, en webbapp för livsplanering som gör visionboards till mål, projekt och uppgifter i en kalender, med ekonomi, journal och en inbyggd AI-guide. Den fungerar på mobil, surfplatta och dator.</p><p>Jag har också byggt Suisens e-handelswebbplats, med kollektioner, produktsidor, varukorg och medlemsinloggning.</p><p>Jag har även byggt webbutiken för cntered, ett varumärke för kvällslatte med saffran, med produktsidor, månadsprenumeration och varukorg.</p>",
     "s4.more": "<p>guidd, appen jag har skapat, har en inbyggd AI-guide som medlemmar kan chatta med för att planera sina mål, projekt och sin kalender.</p>",
