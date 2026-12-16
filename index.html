@@ -227,6 +227,11 @@
   .ref blockquote::before { content: "\201C"; display: block; font-size: 4rem; line-height: 0.7; margin-bottom: 4px; }
   .ref figcaption { font-size: 0.7rem; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); }
   .ref figcaption strong { display: block; color: var(--ink); font-weight: 600; margin-bottom: 4px; }
+  .ref:not(:has(blockquote)) { padding-top: 0; }
+  .ref:not(:has(blockquote)) figcaption strong {
+    font-family: var(--serif); font-weight: 300; font-size: clamp(1.8rem, 3vw, 2.4rem); line-height: 1.1;
+    letter-spacing: -0.01em; text-transform: none; margin-bottom: 12px;
+  }
   .refs-note { margin-top: 56px; font-size: 0.95rem; font-weight: 500; }
   .refs-note a { text-decoration: none; padding-bottom: 3px; border-bottom: 1px solid var(--ink); }
 
@@ -524,20 +529,15 @@
         <h2 data-i18n="refs.title">References</h2>
         <p data-i18n="refs.intro">What people I have worked with say about me.</p>
       </div>
-      <!-- EDIT: one <figure class="ref"> per reference. Texts are in "translations" (r1, r2, r3).
+      <!-- EDIT: one <figure class="ref"> per reference. To add one, copy the figure below and change the name and role.
+           Only add a quote (<blockquote>...</blockquote> above the figcaption) if the person really said it.
            No phone numbers or emails are shown: visitors are asked to contact you instead. -->
       <div class="refs reveal">
         <figure class="ref">
-          <blockquote data-i18n="r1.q">Add a short quote from your reference here.</blockquote>
-          <figcaption><strong data-i18n="r1.n">Reference name</strong><span data-i18n="r1.r">Title, Company</span></figcaption>
+          <figcaption><strong>Carolina Alphonso</strong><span data-i18n="r1.r">Store Manager, Synoptik</span></figcaption>
         </figure>
         <figure class="ref">
-          <blockquote data-i18n="r2.q">Add a short quote from your reference here.</blockquote>
-          <figcaption><strong data-i18n="r2.n">Reference name</strong><span data-i18n="r2.r">Title, Company</span></figcaption>
-        </figure>
-        <figure class="ref">
-          <blockquote data-i18n="r3.q">Add a short quote from your reference here.</blockquote>
-          <figcaption><strong data-i18n="r3.n">Reference name</strong><span data-i18n="r3.r">Title, Company</span></figcaption>
+          <figcaption><strong>James Bermingham</strong><span data-i18n="r2.r">Founder, FloCryo</span></figcaption>
         </figure>
       </div>
       <p class="refs-note reveal"><span data-i18n="refs.note">Contact details for my references are available on request.</span> <a href="#contact" data-i18n="refs.ask">Ask me</a></p>
@@ -607,11 +607,9 @@ const translations = {
     "edu.c2.tag": "Experience", "edu.c2.t": "International working life",
     "edu.c2.d": "Studying and working abroad has made me adaptable, independent and confident communicating with people from many backgrounds.",
     "nav.refs": "References",
-    "refs.title": "References", "refs.intro": "What people I have worked with say about me.",
+    "refs.title": "References", "refs.intro": "People I have worked with.",
     "refs.note": "Contact details for my references are available on request.", "refs.ask": "Ask me",
-    "r1.q": "Add a short quote from your reference here.", "r1.n": "Reference name", "r1.r": "Title, Company",
-    "r2.q": "Add a short quote from your reference here.", "r2.n": "Reference name", "r2.r": "Title, Company",
-    "r3.q": "Add a short quote from your reference here.", "r3.n": "Reference name", "r3.r": "Title, Company",
+    "r1.r": "Store Manager, Synoptik", "r2.r": "Founder, FloCryo",
     "contact.title": "Let's work <em>together</em>.", "footer.top": "Back to top",
     "contact.text": "Have a role, a project or an idea? I probably have a tool for it.",
     "meta.title": "Alva Rosenqvist | Portfolio"
@@ -661,11 +659,9 @@ const translations = {
     "edu.c2.tag": "Erfarenhet", "edu.c2.t": "Internationellt arbetsliv",
     "edu.c2.d": "Att studera och arbeta utomlands har gjort mig anpassningsbar, självständig och trygg i att kommunicera med människor från många olika bakgrunder.",
     "nav.refs": "Referenser",
-    "refs.title": "Referenser", "refs.intro": "Vad personer jag har arbetat med säger om mig.",
+    "refs.title": "Referenser", "refs.intro": "Personer jag har arbetat med.",
     "refs.note": "Kontaktuppgifter till mina referenser lämnas på begäran.", "refs.ask": "Fråga mig",
-    "r1.q": "Lägg in ett kort citat från din referens här.", "r1.n": "Referensens namn", "r1.r": "Titel, Företag",
-    "r2.q": "Lägg in ett kort citat från din referens här.", "r2.n": "Referensens namn", "r2.r": "Titel, Företag",
-    "r3.q": "Lägg in ett kort citat från din referens här.", "r3.n": "Referensens namn", "r3.r": "Titel, Företag",
+    "r1.r": "Butikschef, Synoptik", "r2.r": "Grundare, FloCryo",
     "contact.title": "Ska vi jobba <em>tillsammans</em>?", "footer.top": "Till toppen",
     "contact.text": "Har du en tjänst, ett projekt eller en idé? Jag har troligen ett verktyg för det.",
     "meta.title": "Alva Rosenqvist | Portfolio"
