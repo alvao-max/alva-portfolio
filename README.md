@@ -5,7 +5,7 @@ A one-page portfolio in English and Swedish. Everything is in `index.html`: no b
 ## Edit
 
 - **Texts (both languages):** the `translations` list near the bottom of `index.html`. Change the same key under `en` and `sv`.
-- **Skill dropdowns:** clicking a skill opens a dropdown with your longer text, images and links. The text is in keys `s1.more` to `s8.more` in `translations`; images and links go in that skill's `<div class="shots">` and `<div class="links">` (see the `EDIT` note above the skill list).
+- **Skill dropdowns:** clicking a skill opens a dropdown with your longer text, images and links. The text is in keys `s1.more` to `s9.more` in `translations`; images and links go in that skill's `<div class="shots">` and `<div class="links">` (see the `EDIT` note above the skill list).
 - **References:** keys `r1`, `r2`, `r3` in `translations` (quote, name, title). No contact details are shown; the page says they are available on request.
 - **Name, email, social links:** search for `EDIT:` in `index.html`.
 - **Colours and fonts:** the `:root` block at the top of the `<style>` section.
